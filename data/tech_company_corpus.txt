@@ -1,0 +1,51 @@
+
+--- OpenAI ---
+OpenAI là một phòng thí nghiệm nghiên cứu trí tuệ nhân tạo (AI) của Mỹ bao gồm tổ chức phi lợi nhuận OpenAI Incorporated (OpenAI Inc.) và công ty con hoạt động vì lợi nhuận OpenAI Limited Partnership (OpenAI LP). OpenAI tiến hành nghiên cứu AI với mục đích đã tuyên bố là thúc đẩy và phát triển một AI thân thiện. Các hệ thống OpenAI chạy trên siêu máy tính mạnh thứ năm trên thế giới. Tổ chức được thành lập tại San Francisco vào năm 2015 bởi Sam Altman, Reid Hoffman, Jessica Livingston, Elon Musk, Ilya Sutskever, Peter Thiel và những người khác. Musk đã từ chức khỏi hội đồng quản trị vào năm 2018 nhưng vẫn là một nhà tài trợ. Microsoft đã cung cấp cho OpenAI LP khoản đầu tư 1 tỷ USD vào năm 2019 và khoản đầu tư thứ hai trong nhiều năm vào tháng 1 năm 2023, được báo cáo là 10 tỷ USD.
+
+
+== Lịch sử ==
+
+
+=== Khởi đầu phi lợi nhuận (2015–2018) ===
+Vào tháng 12 năm 2015, Sam Altman, Greg Brockman, Reid Hoffman, Jessica Livingston, Peter Thiel, Elon Musk, Amazon Web Services (AWS), Infosys và YC Research đã công bố việc thành lập OpenAI và cam kết hơn 1 tỷ USD cho liên doanh. Tổ chức tuyên bố rằng họ sẽ "hợp tác tự do" với các tổ chức và nhà nghiên cứu khác bằng cách công khai các bằng sáng chế và nghiên cứu của mình. OpenAI có trụ sở chính tại Tòa nhà Pioneer ở Quận Mission, San Francisco.
+Theo Wired, Brockman đã gặp Yoshua Bengio, một trong những "cha đẻ" của học sâu và lập danh sách "những nhà nghiên cứu giỏi nhất trong lĩnh vực này". Brockman có thể đã thuê chín người trong số họ làm nhân viên đầu tiên vào tháng 12 năm 2015.
+
+--- Microsoft ---
+Microsoft là một tập đoàn đa quốc gia của Hoa Kỳ đặt trụ sở chính tại Redmond, Washington; chuyên phát triển, sản xuất, kinh doanh bản quyền phần mềm và hỗ trợ trên diện rộng các sản phẩm và dịch vụ liên quan đến máy tính. Công ty được sáng lập bởi Bill Gates và Paul Allen vào ngày 4 tháng 4 năm 1975. Nếu tính theo doanh thu thì Microsoft là hãng sản xuất phần mềm lớn nhất thế giới. Nó cũng được gọi là "một trong những công ty có giá trị nhất trên thế giới".
+Được thành lập để phát triển phần mềm trình thông dịch BASIC cho máy Altair 8800, Microsoft vươn lên thống trị thị trường hệ điều hành cho máy tính gia đình với MS-DOS giữa những năm 1980. Cổ phiếu của công ty sau khi được phát hành lần đầu ra thị trường đã tăng giá nhanh chóng và tạo ra 4 tỷ phú và 12.000 triệu phú trong công ty. Kể từ thập niên 1990, công ty đã đa dạng hóa sản phẩm hệ điều hành và tiến hành nhiều thương vụ thâu tóm công ty mà điển hình là sáp nhập LinkedIn với giá 26,2 tỉ đô la vào tháng 12 năm 2016, và Skype Technologies với 8,5 tỉ đô la vào tháng 5 năm 2011. Công ty cũng cung cấp nhiều phần mềm máy tính và máy chủ cho người dùng cá nhân và doanh nghiệp, trong đó có công cụ tìm kiếm Internet (với Bing), thị trường dịch vụ số (với MSN), thực tế hỗn hợp (HoloLens), điện toán đám mây (Azure) và môi trường phát triển phần mềm (Visual Studio).
+Năm 2000, Steve Ballmer thay thế Gates ở vai trò CEO, tái định hướng công ty theo chiến lược "thiết bị và dịch vụ". Sự thay đổi bắt đầu bằng việc sáp nhập Danger Inc.
+
+--- Google ---
+Google LLC (n.đ. 'Công ty trách nhiệm hữu hạn Google') là một công ty công nghệ đa quốc gia của Mỹ, chuyên về các dịch vụ và sản phẩm liên quan đến Internet, bao gồm các công nghệ quảng cáo trực tuyến, công cụ tìm kiếm, điện toán đám mây, phần mềm và phần cứng. Đây được coi là một trong những công ty công nghệ Big Four, cùng với Amazon, Apple và Facebook.
+Google được thành lập vào năm 1998 bởi Larry Page và Sergey Brin trong khi họ là nghiên cứu sinh đã có bằng tiến sĩ tại Đại học Stanford ở California. Họ cùng nhau sở hữu khoảng 14% cổ phần và kiểm soát 56% quyền biểu quyết của cổ đông thông qua cổ phiếu ưu đãi. Họ đã hợp nhất Google thành một công ty tư nhân vào ngày 4 tháng 9 năm 1998. Một đợt chào bán công khai lần đầu (IPO) diễn ra vào ngày 19 tháng 8 năm 2004 và Google chuyển đến trụ sở chính tại Mountain View, California với tên Googleplex. Vào tháng 8 năm 2015, Google đã công bố kế hoạch tổ chức lại công ty với tư cách là một tập đoàn có tên là Alphabet Inc. Google là công ty con hàng đầu của Alphabet và sẽ tiếp tục là công ty ô dù vì lợi ích Internet của Alphabet. Sundar Pichai được bổ nhiệm làm CEO của Google, thay thế Larry Page trở thành CEO của Alphabet.
+Sự phát triển nhanh chóng của công ty kể từ khi thành lập đã kích hoạt một chuỗi các sản phẩm, mua lại để sáp nhập và hợp tác ngoài công cụ tìm kiếm cốt lõi của Google (Google Tìm kiếm).
+
+--- Apple Inc. ---
+Apple Inc. là một tập đoàn công nghệ đa quốc gia của Hoa Kỳ chuyên về thiết kế và phát triển các thiết bị điện tử tiêu dùng, phần mềm máy tính cùng dịch vụ trực tuyến có trụ sở chính đặt tại Cupertino, California. Đây là một trong năm công ty lớn của ngành công nghệ thông tin Hoa Kỳ cùng với Amazon, Google, Microsoft và Meta. Các dòng sản phẩm phần cứng của hãng bao gồm điện thoại thông minh iPhone, máy tính bảng iPad, máy tính xách tay MacBook, máy tính cá nhân Mac, máy nghe nhạc di động iPod, đồng hồ thông minh Apple Watch, máy phát đa phương tiện kỹ thuật số Apple TV, tai nghe không dây AirPods, tai nghe AirPods Max và loa thông minh HomePod. Phần mềm của Apple bao gồm hệ điều hành macOS, iOS, iPadOS, watchOS và tvOS, trình phát đa phương tiện iTunes, trình duyệt web Safari, mã nhận dạng nhạc Shazam, gói làm việc năng suất và sáng tạo iLife và iWork, cũng như các ứng dụng chuyên nghiệp khác như Final Cut Pro, Logic Pro và Xcode. Các dịch vụ trực tuyến bao gồm iTunes Store, iOS App Store, Mac App Store, Apple Arcade, Apple Music, Apple TV +, iMessage và iCloud. Các dịch vụ khác bao gồm Apple Store, Genius Bar, AppleCare, Apple Pay, Apple Pay Cash và Apple Card.
+Apple được Steve Jobs, Steve Wozniak và Ronald Wayne thành lập vào tháng 4 năm 1976 để phát triển và bán máy tính cá nhân Apple I của Wozniak, mặc dù Wayne đã bán lại cổ phần của mình trong vòng 12 ngày. Nó được hợp nhất thành Apple Computer, Inc., vào tháng 1 năm 1977, và doanh số bán máy tính của nó, bao gồm cả Apple I và Apple II, đã tăng lên nhanh chóng.
+Jobs và Wozniak đã thuê một nhân viên thiết kế máy tính và có một dây chuyền sản xuất bắt đầu từ ga ra của Jobs.
+
+--- Meta Platforms ---
+Meta Platforms, Inc. (tiếng Việt: Tập đoàn Nền tảng Meta), tên thương mại Meta, tên cũ Facebook, Inc. và TheFacebook, Inc., là một công ty truyền thông xã hội và công nghệ Mỹ có trụ sở tại Menlo Park, California. Được thành lập bởi Mark Zuckerberg, cùng với các sinh viên và bạn cùng phòng của Đại học Harvard, Eduardo Saverin, Andrew McCollum, Dustin Moskovitz và Chris Hughes, ban đầu là TheFacebook.com trên Facebook, trang web mạng xã hội toàn cầu phổ biến. Đây được coi là một trong những công ty công nghệ Big Five cùng với Microsoft, Amazon, Apple và Google. Meta là một trong những công ty có giá trị nhất thế giới.
+Meta cung cấp các sản phẩm và dịch vụ khác. Công ty đã mua lại Instagram, WhatsApp và Oculus và phát triển độc lập các ứng dụng Facebook Messenger, Threads, Facebook Watch và Facebook Portal. Công ty còn có 9,99% cổ phần trên Jio Platforms.
+Vào tháng 10 năm 2021, thông tin báo chí công bố rằng công ty mẹ của Facebook sẽ đổi tên để thể hiện "sự tập trung vào việc xây dựng" siêu vũ trụ, và được điều chỉnh lại là Meta cuối tháng trên vào 28 tháng 10.
+
+--- Nvidia ---
+NVIDIA (NASDAQ: NVDA, phát âm / ɛnvɪ.di.ə /), một tập đoàn đa quốc gia, chuyên về phát triển bộ xử lý đồ họa (GPU) và công nghệ chipset cho các máy trạm, máy tính cá nhân, và các thiết bị di động. Công ty có trụ sở tại Santa Clara, California, trở thành một nhà cung cấp chính của các mạch tích hợp (ICS) như là đơn vị xử lý đồ họa (GPU) và chipset đồ họa được sử dụng trong thẻ, và giao tiếp trò chơi video và bo mạch chủ của máy tính cá nhân.
+
+
+== Lịch sử ==
+Có ba người đồng sáng lập công ty này:
+
+Hoàng Nhân Huân - Jensen Huang, CEO, một người Mỹ gốc Đài Loan, trước đó là Giám đốc của CoreWare ở LSI Logic và một bộ vi xử lý thiết kế tại AMD.
+Chris Malachowsky, một kỹ sư điện tử làm việc tại Sun Microsystems.
+Curtis Priem, cựu kỹ sư cao cấp và nhà thiết kế chip đồ họa của Sun Microsystems.
+
+
+== Các dòng sản phẩm ==
+Danh mục sản phẩm của nVIDIA bao gồm vi xử lý đồ họa, vi xử lý liên lạc không dây, chipset máy tính để bàn, và phần mềm nghe nhìn kỹ thuật số. nVIDIA được cộng đồng người dùng máy tính biết đến chủ yếu nhờ dòng sản phẩm GeForce, bao gồm một dòng chip đồ họa riêng biệt trong các card đồ họa ngoài và công nghệ đồ họa tích hợp được sử dụng trong bo mạch chủ nForce, dòng máy chơi game Xbox đầu tiên của Microsoft, và PlayStation 3 của Sony.
+
+--- Amazon (công ty) ---
+Amazon.com, Inc.  () là một công ty công nghệ đa quốc gia của Mỹ có trụ sở tại Seattle, Washington tập trung vào điện toán đám mây, truyền phát kỹ thuật số, trí tuệ nhân tạo và thương mại điện tử. Công ty này được coi là một trong những công ty công nghệ Big Four cùng với Google, Apple và Facebook.
+Amazon được biết đến với việc làm thay đổi tư duy của các ngành công nghiệp đã được thiết lập thông qua đổi mới công nghệ và phát triển quy mô lớn. Công ty này là thị trường thương mại điện tử lớn nhất thế giới, nhà cung cấp trợ lý AI và nền tảng điện toán đám mây  được đo bằng doanh thu và vốn hóa thị trường. Amazon là công ty Internet lớn nhất tính theo doanh thu trên thế giới. Đây là công ty tư nhân lớn thứ hai ở Hoa Kỳ và là một trong những công ty có giá trị nhất thế giới. Amazon là công ty công nghệ lớn thứ hai tính theo doanh thu.
+Amazon được Jeff Bezos thành lập vào ngày 5 tháng 7 năm 1994, tại Bellevue, Washington. Công ty ban đầu kinh doanh như một nhà phân phối trực tuyến sách nhưng sau đó mở rộng thêm để bán đồ điện tử, phần mềm, trò chơi video, may mặc, đồ nội thất, thực phẩm, đồ chơi và trang sức.

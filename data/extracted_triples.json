@@ -1,0 +1,1172 @@
+[
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Elon Musk"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Sam Altman"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "PRODUCES",
+        "object": "ChatGPT"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "PARTNERS_WITH",
+        "object": "Microsoft"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "LOCATED_IN",
+        "object": "San Francisco"
+    },
+    {
+        "subject": "ChatGPT",
+        "relation": "USES",
+        "object": "AI Technology"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PARTNERS_WITH",
+        "object": "OpenAI"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Sam Altman"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Reid Hoffman"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Jessica Livingston"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Elon Musk"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Ilya Sutskever"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_BY",
+        "object": "Peter Thiel"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "LOCATED_IN",
+        "object": "San Francisco"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "FOUNDED_IN",
+        "object": "2015"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "HAS_SUBSIDIARY",
+        "object": "OpenAI LP"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "HAS_SUBSIDIARY",
+        "object": "OpenAI Inc."
+    },
+    {
+        "subject": "OpenAI LP",
+        "relation": "INVESTED_BY",
+        "object": "Microsoft"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "INVESTED_IN",
+        "object": "OpenAI LP"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "INVESTED_AMOUNT",
+        "object": "1 billion USD"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "INVESTED_AMOUNT",
+        "object": "10 billion USD"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "HAS_GOAL",
+        "object": "Develop friendly AI"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "RUNS_ON",
+        "object": "Fifth strongest supercomputer"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "HAS_LOCATION",
+        "object": "Pioneer Building"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "COLLABORATES_WITH",
+        "object": "Amazon Web Services"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "COLLABORATES_WITH",
+        "object": "Infosys"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "COLLABORATES_WITH",
+        "object": "YC Research"
+    },
+    {
+        "subject": "Brockman",
+        "relation": "MET_WITH",
+        "object": "Yoshua Bengio"
+    },
+    {
+        "subject": "Brockman",
+        "relation": "HIRED",
+        "object": "Nine researchers"
+    },
+    {
+        "subject": "OpenAI",
+        "relation": "HAS_COMMITMENT",
+        "object": "1 billion USD"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "FOUNDED_BY",
+        "object": "Bill Gates"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "LOCATED_IN",
+        "object": "Redmond"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PRODUCES",
+        "object": "Windows"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PRODUCES",
+        "object": "Office"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PARTNERS_WITH",
+        "object": "LinkedIn"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "ACQUIRES",
+        "object": "GitHub"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "DEVELOPS",
+        "object": "Azure"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "EMPLOYS",
+        "object": "Satya Nadella"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "HAS_PRODUCT",
+        "object": "Surface"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "INVESTS_IN",
+        "object": "Artificial Intelligence"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "FOUNDED_BY",
+        "object": "Bill Gates"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "FOUNDED_BY",
+        "object": "Paul Allen"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "LOCATED_IN",
+        "object": "Redmond"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "LOCATED_IN",
+        "object": "Washington"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PRODUCES",
+        "object": "BASIC"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PRODUCES",
+        "object": "MS-DOS"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "ACQUIRED",
+        "object": "LinkedIn"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "ACQUIRED",
+        "object": "Skype Technologies"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PROVIDES",
+        "object": "Bing"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PROVIDES",
+        "object": "MSN"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PROVIDES",
+        "object": "HoloLens"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PROVIDES",
+        "object": "Azure"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "PROVIDES",
+        "object": "Visual Studio"
+    },
+    {
+        "subject": "Steve Ballmer",
+        "relation": "REPLACED",
+        "object": "Bill Gates"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "HAS_CEO",
+        "object": "Steve Ballmer"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "ESTABLISHED_ON",
+        "object": "4 tháng 4 năm 1975"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "IS_LARGEST",
+        "object": "phần mềm thế giới"
+    },
+    {
+        "subject": "Microsoft",
+        "relation": "HAS_STRATEGY",
+        "object": "thiết bị và dịch vụ"
+    },
+    {
+        "subject": "Google",
+        "relation": "FOUNDED_BY",
+        "object": "Larry Page"
+    },
+    {
+        "subject": "Google",
+        "relation": "FOUNDED_BY",
+        "object": "Sergey Brin"
+    },
+    {
+        "subject": "Google",
+        "relation": "PRODUCES",
+        "object": "Search Engine"
+    },
+    {
+        "subject": "Google",
+        "relation": "PARTNERS_WITH",
+        "object": "Android"
+    },
+    {
+        "subject": "Google",
+        "relation": "LOCATED_IN",
+        "object": "Mountain View"
+    },
+    {
+        "subject": "Google",
+        "relation": "ACQUIRES",
+        "object": "YouTube"
+    },
+    {
+        "subject": "Google",
+        "relation": "ACQUIRES",
+        "object": "Waze"
+    },
+    {
+        "subject": "Google",
+        "relation": "DEVELOPS",
+        "object": "Google Cloud"
+    },
+    {
+        "subject": "Google",
+        "relation": "DEVELOPS",
+        "object": "Google Ads"
+    },
+    {
+        "subject": "Google",
+        "relation": "DEVELOPS",
+        "object": "Google Maps"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "FOUNDED_BY",
+        "object": "Larry Page"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "FOUNDED_BY",
+        "object": "Sergey Brin"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "LOCATED_IN",
+        "object": "Mountain View, California"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "PARTNERS_WITH",
+        "object": "Alphabet Inc."
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_CEO",
+        "object": "Sundar Pichai"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "WAS_FOUNDED_IN",
+        "object": "1998"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_PRODUCT",
+        "object": "Google Tìm kiếm"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_PRODUCT",
+        "object": "công nghệ quảng cáo trực tuyến"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_PRODUCT",
+        "object": "điện toán đám mây"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_PRODUCT",
+        "object": "phần mềm"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_PRODUCT",
+        "object": "phần cứng"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_AQUISITION",
+        "object": "các sản phẩm, mua lại để sáp nhập"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "IS_PART_OF",
+        "object": "Big Four"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Amazon"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Apple"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Facebook"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_SHAREHOLDER",
+        "object": "cổ đông"
+    },
+    {
+        "subject": "Google LLC",
+        "relation": "HAS_VOTING_RIGHTS",
+        "object": "56% quyền biểu quyết"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Steve Jobs"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "iPhone"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "iPad"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "MacBook"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "LOCATED_IN",
+        "object": "Cupertino"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PARTNERS_WITH",
+        "object": "IBM"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "COMPETES_WITH",
+        "object": "Microsoft"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "COMPETES_WITH",
+        "object": "Google"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "LOCATED_IN",
+        "object": "Cupertino, California"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Steve Jobs"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Steve Wozniak"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Ronald Wayne"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "FOUNDED_IN",
+        "object": "April 1976"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "iPhone"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "iPad"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "MacBook"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "Mac"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "iPod"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "Apple Watch"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "Apple TV"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "AirPods"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "AirPods Max"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "PRODUCES",
+        "object": "HomePod"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "macOS"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "iOS"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "iPadOS"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "watchOS"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "tvOS"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "iTunes"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "Safari"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "Shazam"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "iLife"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "iWork"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "Final Cut Pro"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "Logic Pro"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "DEVELOPS",
+        "object": "Xcode"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "iTunes Store"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "iOS App Store"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Mac App Store"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Arcade"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Music"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple TV +"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "iMessage"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "iCloud"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Store"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Genius Bar"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "AppleCare"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Pay"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Pay Cash"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "OFFERS",
+        "object": "Apple Card"
+    },
+    {
+        "subject": "Apple Inc.",
+        "relation": "MERGED_INTO",
+        "object": "Apple Computer, Inc."
+    },
+    {
+        "subject": "Apple I",
+        "relation": "DEVELOPED_BY",
+        "object": "Steve Wozniak"
+    },
+    {
+        "subject": "Apple I",
+        "relation": "SOLD_BY",
+        "object": "Apple Inc."
+    },
+    {
+        "subject": "Apple II",
+        "relation": "SOLD_BY",
+        "object": "Apple Inc."
+    },
+    {
+        "subject": "Steve Jobs",
+        "relation": "HIRED",
+        "object": "computer designer"
+    },
+    {
+        "subject": "Steve Jobs",
+        "relation": "STARTED",
+        "object": "production line"
+    },
+    {
+        "subject": "Steve Jobs",
+        "relation": "STARTED",
+        "object": "garage"
+    },
+    {
+        "subject": "Meta Platforms",
+        "relation": "FOUNDED_BY",
+        "object": "Mark Zuckerberg"
+    },
+    {
+        "subject": "Meta Platforms",
+        "relation": "PRODUCES",
+        "object": "Facebook"
+    },
+    {
+        "subject": "Meta Platforms",
+        "relation": "PRODUCES",
+        "object": "Instagram"
+    },
+    {
+        "subject": "Meta Platforms",
+        "relation": "PRODUCES",
+        "object": "WhatsApp"
+    },
+    {
+        "subject": "Meta Platforms",
+        "relation": "LOCATED_IN",
+        "object": "Menlo Park"
+    },
+    {
+        "subject": "Mark Zuckerberg",
+        "relation": "CO_FOUNDERS",
+        "object": "Eduardo Saverin"
+    },
+    {
+        "subject": "Mark Zuckerberg",
+        "relation": "CO_FOUNDERS",
+        "object": "Andrew McCollum"
+    },
+    {
+        "subject": "Mark Zuckerberg",
+        "relation": "CO_FOUNDERS",
+        "object": "Dustin Moskovitz"
+    },
+    {
+        "subject": "Mark Zuckerberg",
+        "relation": "CO_FOUNDERS",
+        "object": "Chris Hughes"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ALSO_KNOWN_AS",
+        "object": "Meta"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ALSO_KNOWN_AS",
+        "object": "Facebook, Inc."
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ALSO_KNOWN_AS",
+        "object": "TheFacebook, Inc."
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Mark Zuckerberg"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Eduardo Saverin"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Andrew McCollum"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Dustin Moskovitz"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Chris Hughes"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "LOCATED_IN",
+        "object": "Menlo Park, California"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "PARTNERS_WITH",
+        "object": "Microsoft"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "PARTNERS_WITH",
+        "object": "Amazon"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "PARTNERS_WITH",
+        "object": "Apple"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "PARTNERS_WITH",
+        "object": "Google"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ACQUIRES",
+        "object": "Instagram"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ACQUIRES",
+        "object": "WhatsApp"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "ACQUIRES",
+        "object": "Oculus"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "DEVELOPS",
+        "object": "Facebook Messenger"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "DEVELOPS",
+        "object": "Threads"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "DEVELOPS",
+        "object": "Facebook Watch"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "DEVELOPS",
+        "object": "Facebook Portal"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "OWNS",
+        "object": "9.99% cổ phần trên Jio Platforms"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "REBRANDED_AS",
+        "object": "Meta"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "FOUNDED_IN",
+        "object": "Harvard University"
+    },
+    {
+        "subject": "Meta Platforms, Inc.",
+        "relation": "IS_PART_OF",
+        "object": "Big Five Technology Companies"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "FOUNDED_BY",
+        "object": "Jensen Huang"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "PRODUCES",
+        "object": "Graphics Processing Units"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "LOCATED_IN",
+        "object": "Santa Clara, California"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "PARTNERS_WITH",
+        "object": "Microsoft"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "ACQUIRES",
+        "object": "Mellanox Technologies"
+    },
+    {
+        "subject": "Nvidia",
+        "relation": "DEVELOPS",
+        "object": "Artificial Intelligence"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "FOUNDED_BY",
+        "object": "Hoàng Nhân Huân"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "FOUNDED_BY",
+        "object": "Chris Malachowsky"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "FOUNDED_BY",
+        "object": "Curtis Priem"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "LOCATED_IN",
+        "object": "Santa Clara, California"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "PRODUCES",
+        "object": "bộ xử lý đồ họa (GPU)"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "PRODUCES",
+        "object": "công nghệ chipset"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "PRODUCES",
+        "object": "vi xử lý liên lạc không dây"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "PRODUCES",
+        "object": "chipset máy tính để bàn"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "PRODUCES",
+        "object": "phần mềm nghe nhìn kỹ thuật số"
+    },
+    {
+        "subject": "NVIDIA",
+        "relation": "KNOWN_FOR",
+        "object": "dòng sản phẩm GeForce"
+    },
+    {
+        "subject": "GeForce",
+        "relation": "USED_IN",
+        "object": "card đồ họa ngoài"
+    },
+    {
+        "subject": "GeForce",
+        "relation": "USED_IN",
+        "object": "bo mạch chủ nForce"
+    },
+    {
+        "subject": "nForce",
+        "relation": "USED_IN",
+        "object": "Xbox đầu tiên của Microsoft"
+    },
+    {
+        "subject": "nForce",
+        "relation": "USED_IN",
+        "object": "PlayStation 3 của Sony"
+    },
+    {
+        "subject": "Hoàng Nhân Huân",
+        "relation": "POSITION",
+        "object": "CEO"
+    },
+    {
+        "subject": "Hoàng Nhân Huân",
+        "relation": "NATIONALITY",
+        "object": "Mỹ gốc Đài Loan"
+    },
+    {
+        "subject": "Chris Malachowsky",
+        "relation": "POSITION",
+        "object": "kỹ sư điện tử"
+    },
+    {
+        "subject": "Curtis Priem",
+        "relation": "POSITION",
+        "object": "cựu kỹ sư cao cấp"
+    },
+    {
+        "subject": "Curtis Priem",
+        "relation": "WORKED_AT",
+        "object": "Sun Microsystems"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "FOUNDED_BY",
+        "object": "Jeff Bezos"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "LOCATED_IN",
+        "object": "Seattle"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "PRODUCES",
+        "object": "Amazon Prime"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "PARTNERS_WITH",
+        "object": "Whole Foods Market"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "ACQUIRES",
+        "object": "Zappos"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "HAS_PRODUCT",
+        "object": "Kindle"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "HAS_SERVICE",
+        "object": "AWS"
+    },
+    {
+        "subject": "Amazon",
+        "relation": "EMPLOYS",
+        "object": "1.3 triệu nhân viên"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "LOCATED_IN",
+        "object": "Seattle, Washington"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOUNDED_BY",
+        "object": "Jeff Bezos"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOUNDED_ON",
+        "object": "5 tháng 7 năm 1994"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOCUSES_ON",
+        "object": "điện toán đám mây"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOCUSES_ON",
+        "object": "truyền phát kỹ thuật số"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOCUSES_ON",
+        "object": "trí tuệ nhân tạo"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "FOCUSES_ON",
+        "object": "thương mại điện tử"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_PART_OF",
+        "object": "Big Four"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Google"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Apple"
+    },
+    {
+        "subject": "Big Four",
+        "relation": "INCLUDES",
+        "object": "Facebook"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_LARGEST",
+        "object": "thị trường thương mại điện tử thế giới"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_LARGEST",
+        "object": "công ty Internet tính theo doanh thu"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_SECOND_LARGEST",
+        "object": "công ty tư nhân ở Hoa Kỳ"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_ONE_OF",
+        "object": "công ty có giá trị nhất thế giới"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "IS_SECOND_LARGEST",
+        "object": "công ty công nghệ tính theo doanh thu"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "STARTED_AS",
+        "object": "nhà phân phối trực tuyến sách"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "đồ điện tử"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "phần mềm"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "trò chơi video"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "may mặc"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "đồ nội thất"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "thực phẩm"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "đồ chơi"
+    },
+    {
+        "subject": "Amazon.com, Inc.",
+        "relation": "EXPANDED_TO",
+        "object": "trang sức"
+    }
+]
